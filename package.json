@@ -1,0 +1,43 @@
+{
+  "name": "chatbot",
+  "version": "1.0.0",
+  "description": "A modern AI chatbot web application built with Next.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sriram-2601/chatbot.git"
+  },
+  "keywords": [
+    "chatbot",
+    "ai",
+    "nextjs",
+    "react",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sriram-2601/chatbot/issues"
+  },
+  "homepage": "https://github.com/sriram-2601/chatbot#readme",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.16",
+    "next": "^15.0.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3"
+  }
+}
