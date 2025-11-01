@@ -1,0 +1,12 @@
+{
+  "name": "project-samarth",
+  "version": "1.0.0",
+  "description": "Intelligent Q&A System for Government Data",
+  "scripts": {
+    "dev": "cd frontend && python -m http.server 8080",
+    "backend": "cd backend && uvicorn main:app --reload --port 8000"
+  },
+  "keywords": ["government", "data", "qa", "agriculture", "climate"],
+  "author": "",
+  "license": "MIT"
+}
